@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    
+}
+/*Explique as linhas de código em português*/
+body {
+    font-family: Arial, sans-serif; /* Define a fonte padrão do corpo do documento como Arial, ou uma fonte sans-serif caso Arial não esteja disponível */
+    background-color: #f4f4f4; /* Define a cor de fundo do corpo do documento como um tom claro de cinza */
+    color: #333; /* Define a cor do texto como um tom escuro de cinza para melhor legibilidade */
+    line-height: 1.6; /* Define a altura da linha do texto para 1.6 vezes o tamanho da fonte, melhorando a legibilidade */
+    padding: 20px; /* Adiciona um espaçamento interno de 20 pixels ao redor do conteúdo do corpo */
+}
+header {
+    background: #50b3a2;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+
+}
+nav ul li a {
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        padding: 10px;
+    
+    
+}
+.card {
+    width: 300px;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+.card p {
+    font-weight: bold;
+    font-size: 1.2cm;
+    padding: 18px 12px 18px 12px;
+    margin: 0;
+
+}
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #333;
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    
+}
+.fundo {
+    background-color: aquamarine;
+}
